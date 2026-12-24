@@ -155,8 +155,8 @@ CPU-Scheduling-Simulator
 
 ## 📸 Screenshots
 
-> *<img width="1920" height="1080" alt="1" src="https://github.com/user-attachments/assets/c4da1a7c-054a-4936-bc91-50996253e1e7" />
-*
+* you can see in presentation
+
 - **Main Menu** — `docs/main-menu.png`
 - **Process Input Screen** — `docs/process-input.png`
 - **Gantt Chart & Process Table (FCFS / SRTF)** — `docs/gantt-results.png`
