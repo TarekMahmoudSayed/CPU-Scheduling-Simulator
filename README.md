@@ -1,4 +1,4 @@
-# CPU Scheduling Simulator (OS 2027)
+# CPU Scheduling Simulator (OS Final Project)
 
 An interactive **C# Console Application** built using **Object-Oriented Programming (OOP)** to simulate, visualize, and compare classic **CPU Scheduling Algorithms** from Operating Systems theory.
 
